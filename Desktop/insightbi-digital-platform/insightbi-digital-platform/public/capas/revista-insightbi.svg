@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#07110f"/><stop offset=".55" stop-color="#123d30"/><stop offset="1" stop-color="#20d67b"/></linearGradient></defs>
+  <rect width="900" height="1200" fill="url(#g)"/>
+  <rect x="70" y="80" width="760" height="1040" rx="34" fill="#07110f" opacity=".78" stroke="#20d67b" stroke-width="4"/>
+  <text x="110" y="190" fill="#20d67b" font-family="Arial" font-size="34" font-weight="700">INSIGHTBI SOLUTIONS</text>
+  <text x="110" y="520" fill="#eefbf4" font-family="Arial" font-size="76" font-weight="900">revista-insightbi</text>
+  <text x="110" y="610" fill="#a7b9b0" font-family="Arial" font-size="32">Produto digital premium</text>
+  <circle cx="690" cy="910" r="110" fill="#20d67b" opacity=".2"/>
+  <text x="110" y="1030" fill="#d6b25e" font-family="Arial" font-size="28" font-weight="700">Conhecimento aplicado para decisão</text>
+</svg>

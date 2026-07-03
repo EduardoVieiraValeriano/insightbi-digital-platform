@@ -1,0 +1,6 @@
+import { Header } from '@/components/Header';
+import { Footer } from '@/components/Footer';
+import { ProductCard } from '@/components/ProductCard';
+import { products } from '@/data/products';
+import Link from 'next/link';
+export default function Home(){return <><Header/><main className="container"><section className="hero"><div><div className="tag">Loja oficial InsightBI</div><h1>Venda seus livros digitais com aparência premium e pagamento automático.</h1><p>Portal para e-books, revistas executivas, cursos e materiais digitais. Preparado para Mercado Pago, PIX, cartão e liberação automática de download.</p><div className="actions"><Link className="btn" href="/livros">Ver produtos</Link><Link className="btn secondary" href="/admin">Painel admin</Link></div></div><div className="panel"><h2>Estrutura do MVP</h2><p className="muted">Produtos cadastrados, páginas individuais, checkout, área do cliente e banco Supabase preparado.</p><ul><li>PIX e cartão via Mercado Pago</li><li>Downloads protegidos via Supabase Storage</li><li>Painel administrativo inicial</li><li>Pronto para publicar na Vercel</li></ul></div></section><h2 className="section-title">Produtos em destaque</h2><div className="grid">{products.map(p=><ProductCard key={p.id} product={p}/>)}</div></main><Footer/></>}

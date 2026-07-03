@@ -1,0 +1,1 @@
+export function Footer(){return <footer className="footer"><div className="container">© InsightBI Solutions Consultoria em Tecnologia LTDA — Produtos digitais, inteligência e conhecimento aplicado.</div></footer>}

@@ -1,0 +1,2 @@
+import { Header } from '@/components/Header';import { Footer } from '@/components/Footer';
+export default function Login(){return <><Header/><main className="container"><h1 className="section-title">Login</h1><div className="panel" style={{maxWidth:520}}><p className="muted">Tela preparada para Supabase Auth. Conecte o login por magic link ou senha no próximo passo.</p><label>Email</label><input placeholder="seuemail@exemplo.com"/><label>Senha</label><input type="password" placeholder="********"/><button className="btn">Entrar</button></div></main><Footer/></>}

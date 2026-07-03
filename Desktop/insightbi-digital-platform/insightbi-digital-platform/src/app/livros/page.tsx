@@ -1,0 +1,2 @@
+import { Header } from '@/components/Header';import { Footer } from '@/components/Footer';import { ProductCard } from '@/components/ProductCard';import { products } from '@/data/products';
+export default function Livros(){return <><Header/><main className="container"><h1 className="section-title">Livros e produtos digitais</h1><p className="muted">Escolha um produto para acessar a página de vendas e iniciar o checkout.</p><div className="grid">{products.map(p=><ProductCard key={p.id} product={p}/>)}</div></main><Footer/></>}
